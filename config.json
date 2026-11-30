@@ -7,7 +7,7 @@
   "accentColor": "#D4A24C",
   "daysAhead": 14,
   "slotStepMin": 15,
-  "servicesUrl": "",
+  "servicesUrl": "https://prenatal-clench-daylong.ngrok-free.dev/webhook/barber/services",
   "slotsUrl": "",
   "bookUrl": "",
   "demo": {
@@ -24,7 +24,7 @@
       { "id": "S10", "name": "Воскова депіляція", "price": 70, "duration": 15 }
     ],
     "masters": [
-      { "id": "M1", "name": "Андрій", "description": "Класичні та сучасні стрижки", "days": "Пн-Сб", "start": "09:00", "end": "19:00" },
+      { "id": "M1", "name": "Максим", "description": "Класичні та сучасні стрижки", "days": "Пн-Сб", "start": "09:00", "end": "19:00" },
       { "id": "M2", "name": "Олена", "description": "Дитячі стрижки та борода", "days": "Вт-Нд", "start": "10:00", "end": "20:00" }
     ]
   }
