@@ -8,7 +8,7 @@
   "daysAhead": 14,
   "slotStepMin": 15,
   "servicesUrl": "https://prenatal-clench-daylong.ngrok-free.dev/webhook/barber/services",
-  "slotsUrl": "",
+  "slotsUrl": "https://prenatal-clench-daylong.ngrok-free.dev/webhook/barber/slots",
   "bookUrl": "",
   "demo": {
     "services": [
