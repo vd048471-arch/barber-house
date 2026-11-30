@@ -1,0 +1,31 @@
+{
+  "salonName": "Barber House",
+  "tagline": "Онлайн-запис на стрижку",
+  "address": "",
+  "phone": "",
+  "currency": "₴",
+  "accentColor": "#D4A24C",
+  "daysAhead": 14,
+  "slotStepMin": 15,
+  "servicesUrl": "",
+  "slotsUrl": "",
+  "bookUrl": "",
+  "demo": {
+    "services": [
+      { "id": "S1", "name": "Стрижка", "price": 250, "duration": 45 },
+      { "id": "S2", "name": "Стрижка бороди", "price": 150, "duration": 30 },
+      { "id": "S3", "name": "Комбо: стрижка + борода", "price": 350, "duration": 75 },
+      { "id": "S4", "name": "Дитяча стрижка", "price": 150, "duration": 30 },
+      { "id": "S5", "name": "Батько + син", "price": 350, "duration": 75 },
+      { "id": "S6", "name": "Стрижка машинкою", "price": 200, "duration": 30 },
+      { "id": "S7", "name": "Гоління голови", "price": 150, "duration": 30 },
+      { "id": "S8", "name": "Гоління", "price": 80, "duration": 20 },
+      { "id": "S9", "name": "Укладка", "price": 50, "duration": 15 },
+      { "id": "S10", "name": "Воскова депіляція", "price": 70, "duration": 15 }
+    ],
+    "masters": [
+      { "id": "M1", "name": "Андрій", "description": "Класичні та сучасні стрижки", "days": "Пн-Сб", "start": "09:00", "end": "19:00" },
+      { "id": "M2", "name": "Олена", "description": "Дитячі стрижки та борода", "days": "Вт-Нд", "start": "10:00", "end": "20:00" }
+    ]
+  }
+}
