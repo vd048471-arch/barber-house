@@ -9,7 +9,7 @@
   "slotStepMin": 15,
   "servicesUrl": "https://prenatal-clench-daylong.ngrok-free.dev/webhook/barber/services",
   "slotsUrl": "https://prenatal-clench-daylong.ngrok-free.dev/webhook/barber/slots",
-  "bookUrl": "",
+  "bookUrl": "https://prenatal-clench-daylong.ngrok-free.dev/webhook-test/barber/book",
   "demo": {
     "services": [
       { "id": "S1", "name": "Стрижка", "price": 250, "duration": 45 },
